@@ -11,3 +11,11 @@ for char in text:
 		shifted_char = chr(shifted_ord + ord('A'))
 		encoded_chars.append(shifted_char)
 
+line_blocks = []
+for i in range(0, len(encoded_chars), 5):
+	block = "".join(encoded_chars[i:i+5])
+	line_blocks.append(block)
+
+	if len(line_blocks) == 10:
+		print(" ".join(line_blocks))
+		line_blocks = []
