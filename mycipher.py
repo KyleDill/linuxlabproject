@@ -19,3 +19,6 @@ for i in range(0, len(encoded_chars), 5):
 	if len(line_blocks) == 10:
 		print(" ".join(line_blocks))
 		line_blocks = []
+
+if line_blocks:
+	print(" ".join(line_blocks))
